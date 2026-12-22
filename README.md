@@ -1,0 +1,64 @@
+# NexusLab
+
+**Laboratorio de realidad virtual para practicar con tus propias manos, usando un celular y un visor de cartón.**
+
+![Menú principal de NexusLab](imagenes/menu.jpg)
+
+NexusLab prepara a estudiantes de bachillerato tecnológico para el laboratorio real. Pueden equivocarse, repetir y aprender sin gastar material ni correr riesgos.
+
+- **Sin controles:** la cámara del celular reconoce las manos.
+- **Sin internet:** todo funciona en el teléfono.
+- **Con calificación automática:** cada intento genera un reporte para el docente.
+
+## Prácticas
+
+| Equipo de protección | Conexión eléctrica |
+|:---:|:---:|
+| <img src="imagenes/equipo-de-proteccion.jpg" width="400" alt="Casco, guantes y lentes sobre una mesa virtual"> | <img src="imagenes/conexion.jpg" width="400" alt="Mesa virtual con cables, apagador y foco"> |
+| **Laboratorio clínico** | **Guía de primer uso** |
+| <img src="imagenes/laboratorio.jpg" width="400" alt="Laboratorio virtual con instrucciones flotantes"> | <img src="imagenes/guia.jpg" width="400" alt="Ventana flotante de la guía inicial"> |
+
+## Reporte para el docente
+
+<img src="imagenes/reporte.jpg" width="520" alt="Reporte de práctica de un alumno de prueba, con calificación por criterio">
+
+*Reporte generado con un alumno de prueba.*
+
+## Avance
+
+| Fecha | Qué se logró |
+|---|---|
+| 27 de septiembre de 2026 | Inicia la investigación y el desarrollo |
+| 23 de octubre de 2026 | Primera versión instalable en Android |
+| Noviembre de 2026 | Prácticas, calificación automática, reportes y guía de primer uso |
+| 27 de noviembre de 2026 | Concurso de Prototipos DGETI, fase local |
+
+El desarrollo continúa. El contenido de las prácticas todavía está en validación con docentes.
+
+## Huellas de autoría
+
+Estas huellas digitales identifican versiones privadas del proyecto sin mostrar su contenido. Si cambia un solo dato del archivo, cambia la huella.
+
+| Versión | SHA-256 |
+|---|---|
+| Primera versión para Android, 23 de octubre de 2026 | `2ef0002e01fb2fbb946bb4367a71b56a73f4197cba0e1fd64000c713a59204d9` |
+| Versión para Android, 17 de noviembre de 2026 | `cc73c1ef9a756c9101b44547aaf7c4daa060b84dfcf73b673347e866d7c6b6f9` |
+
+Historial privado de desarrollo hasta el 21 de noviembre de 2026: 244 versiones guardadas, commit `0c300f777fe0a9950ffd1135529a5c3bc059d712`.
+
+## Equipo
+
+Proyecto de cuatro integrantes:
+
+- **Programación y desarrollo de la aplicación:** Cristopher Alexander Ortiz Siranda
+- **Diseño visual e investigación**
+- **Estructura y redacción de la documentación**
+- **Registro diario de evidencia**
+
+## Tecnología
+
+La interacción con las manos usa [**NexoXR**](https://github.com/ortizsirandacristopher-source/NexoXR-Presentacion), un SDK de Cristopher Alexander Ortiz Siranda. Es un proyecto aparte.
+
+## Derechos
+
+© 2026 Equipo NexusLab. Todos los derechos reservados. Este repositorio es solo una presentación: no incluye código ni archivos del proyecto, y no autoriza su copia, uso ni distribución.
