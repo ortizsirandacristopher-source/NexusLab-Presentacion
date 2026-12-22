@@ -10,6 +10,12 @@ NexusLab prepara a estudiantes de bachillerato tecnológico para el laboratorio 
 - **Sin internet:** todo funciona en el teléfono.
 - **Con calificación automática:** cada intento genera un reporte para el docente.
 
+## En funcionamiento
+
+<a href="video/demo-nexuslab.mp4"><img src="video/demo-nexuslab.webp" width="720" alt="Una mano virtual acciona el apagador y el foco enciende"></a>
+
+[Ver el video (22 s)](video/demo-nexuslab.mp4): equipo de protección, conexión de los cables y prueba del foco.
+
 ## Prácticas
 
 | Equipo de protección | Conexión eléctrica |
