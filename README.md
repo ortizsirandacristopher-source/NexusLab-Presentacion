@@ -48,12 +48,12 @@ Historial privado de desarrollo hasta el 21 de noviembre de 2026: 244 versiones 
 
 ## Equipo
 
-Proyecto de cuatro integrantes:
-
-- **Programación y desarrollo de la aplicación:** Cristopher Alexander Ortiz Siranda
-- **Diseño visual e investigación**
-- **Estructura y redacción de la documentación**
-- **Registro diario de evidencia**
+| Integrante | Función |
+|---|---|
+| **Cristopher Alexander Ortiz Siranda** | Programación y desarrollo de la aplicación |
+| **Hugo Rafael Machuca Chavez** | Diseño visual e investigación |
+| **Fernando Martínez Palomares** | Estructura y redacción de la documentación |
+| **Jorge Sierra Villagómez** | Registro diario de evidencia |
 
 ## Tecnología
 
