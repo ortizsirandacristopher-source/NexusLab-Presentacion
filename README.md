@@ -55,9 +55,9 @@ El desarrollo continúa. El contenido de las prácticas todavía está en valida
 
 **Primer lugar, XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local.** Categoría Alumno, modalidad Tecnológico. Otorgado por el CBTis 52 en Zamora, Michoacán, el 27 de noviembre de 2026.
 
-| Cristopher Alexander Ortiz Siranda | Jorge Sierra Villagómez |
-|:---:|:---:|
-| <img src="imagenes/constancia-cristopher.jpg" width="400" alt="Constancia de primer lugar de Cristopher Alexander Ortiz Siranda como autor de Nexus Lab"> | <img src="imagenes/constancia-jorge.jpg" width="400" alt="Constancia de primer lugar de Jorge Sierra Villagómez como autor de Nexus Lab"> |
+| Cristopher Alexander Ortiz Siranda | Jorge Sierra Villagómez | Fernando Martínez Palomares |
+|:---:|:---:|:---:|
+| <img src="imagenes/constancia-cristopher.jpg" width="270" alt="Constancia de primer lugar de Cristopher Alexander Ortiz Siranda como autor de Nexus Lab"> | <img src="imagenes/constancia-jorge.jpg" width="270" alt="Constancia de primer lugar de Jorge Sierra Villagómez como autor de Nexus Lab"> | <img src="imagenes/constancia-fernando.jpg" width="270" alt="Constancia de primer lugar de Fernando Martínez Palomares como autor de Nexus Lab"> |
 
 *La firma y el sello se ocultaron para evitar copias.*
 
