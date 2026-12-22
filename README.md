@@ -1,12 +1,20 @@
+<div align="center">
+
 # NexusLab
 
-**Laboratorio de realidad virtual para practicar con tus propias manos, usando un celular y un visor de cartón.**
+**Laboratorio de realidad virtual para practicar con tus propias manos**
+
+[Video](#en-funcionamiento) · [Prácticas](#prácticas) · [Avance](#avance) · [Reconocimientos](#reconocimientos) · [Equipo](#equipo)
+
+</div>
 
 🏆 **Primer lugar** en el XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local (CBTis 52, noviembre de 2026).
 
 ![Menú principal de NexusLab](imagenes/menu.jpg)
 
 NexusLab prepara a estudiantes de bachillerato tecnológico para el laboratorio real. Pueden equivocarse, repetir y aprender sin gastar material ni correr riesgos.
+
+Solo hace falta un celular y un visor de cartón.
 
 - **Sin controles:** la cámara del celular reconoce las manos.
 - **Sin internet:** todo funciona en el teléfono.
@@ -80,3 +88,11 @@ La interacción con las manos usa [**NexoXR**](https://github.com/ortizsirandacr
 ## Derechos
 
 © 2026 Equipo NexusLab. Todos los derechos reservados. Este repositorio es solo una presentación: no incluye código ni archivos del proyecto, y no autoriza su copia, uso ni distribución.
+
+---
+
+<div align="center">
+
+[Más realidad virtual](https://github.com/ortizsirandacristopher-source/Videojuegos-VR) · [Portafolio](https://github.com/ortizsirandacristopher-source/ortizsirandacristopher-source)
+
+</div>
