@@ -2,6 +2,8 @@
 
 **Laboratorio de realidad virtual para practicar con tus propias manos, usando un celular y un visor de cartón.**
 
+🏆 **Primer lugar** en el XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local (CBTis 52, noviembre de 2026).
+
 ![Menú principal de NexusLab](imagenes/menu.jpg)
 
 NexusLab prepara a estudiantes de bachillerato tecnológico para el laboratorio real. Pueden equivocarse, repetir y aprender sin gastar material ni correr riesgos.
@@ -37,9 +39,19 @@ NexusLab prepara a estudiantes de bachillerato tecnológico para el laboratorio 
 | 27 de septiembre de 2026 | Inicia la investigación y el desarrollo |
 | 23 de octubre de 2026 | Primera versión instalable en Android |
 | Noviembre de 2026 | Prácticas, calificación automática, reportes y guía de primer uso |
-| 27 de noviembre de 2026 | Concurso de Prototipos DGETI, fase local |
+| 27 de noviembre de 2026 | Primer lugar en el XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local |
 
 El desarrollo continúa. El contenido de las prácticas todavía está en validación con docentes.
+
+## Reconocimientos
+
+**Primer lugar, XXIX Concurso Nacional de Prototipos y Proyectos de Emprendimiento, fase local.** Categoría Alumno, modalidad Tecnológico. Otorgado por el CBTis 52 en Zamora, Michoacán, el 27 de noviembre de 2026.
+
+| Cristopher Alexander Ortiz Siranda | Jorge Sierra Villagómez |
+|:---:|:---:|
+| <img src="imagenes/constancia-cristopher.jpg" width="400" alt="Constancia de primer lugar de Cristopher Alexander Ortiz Siranda como autor de Nexus Lab"> | <img src="imagenes/constancia-jorge.jpg" width="400" alt="Constancia de primer lugar de Jorge Sierra Villagómez como autor de Nexus Lab"> |
+
+*La firma y el sello se ocultaron para evitar copias.*
 
 ## Huellas de autoría
 
